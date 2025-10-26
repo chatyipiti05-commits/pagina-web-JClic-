@@ -1,0 +1,70 @@
+{
+  "title": "Cuerpos geométricos",
+  "author": "Perla Betzaida Ibarra Aguirre (Docente), Adriana Paola Gutiérrez González (Docente), Jazmín Monreal Olivas (Docente)",
+  "school": "Escuela Primaria Club Rotario (Caborca)",
+  "date": "12/10/25",
+  "langCodes": [
+    "es"
+  ],
+  "languages": {
+    "es": "español"
+  },
+  "areaCodes": [
+    "mat"
+  ],
+  "areas": {
+    "es": "Matemáticas"
+  },
+  "levelCodes": [
+    "PRI"
+  ],
+  "levels": {
+    "es": "Primaria (6-12)"
+  },
+  "description": {
+    "es": "Actividad de refuerzo para la materia de matemáticas."
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "cuerpos_geometricos.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 6,
+  "mediaFiles": 24,
+  "totalSize": 325252,
+  "files": [
+    "0-resized.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "circulo.jpg",
+    "cuadrado.jpg",
+    "cuerpo_cuadrado.jpg",
+    "cuerpo_pentagono.jpg",
+    "cuerpo_triangular.jpg",
+    "cuerpos_geometricos.jclic",
+    "cuerpos_geometricos.jclic.js",
+    "favicon.ico",
+    "figura_cuadrado.jpg",
+    "figura_rombo.jpg",
+    "figura_triangulo.jpg",
+    "figuras_para_el_rompecabezas-resized.jpg",
+    "icon-192.png",
+    "icon-72.png",
+    "imagen_de_whatsapp_2025-10-10_a_las_10.22.09_c9accafe.jpg",
+    "imagen_de_whatsapp_2025-10-19_a_las_21.34.25_b830b19f.jpg",
+    "imsmanifest.xml",
+    "index.html",
+    "pentagono.jpg",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "rectangulo.jpg",
+    "rombo.jpg",
+    "triangulo.jpg"
+  ]
+}
